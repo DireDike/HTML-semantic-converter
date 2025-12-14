@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic HTML Converter</title>
+    <meta name="descrption" content="A tool and guide to convert unstructured text into proper, accessible semantic HTML">
+</head>
+<body>
+    <header>
+        <h1>Semantic HTML Converter</h1>
+        <P><strong>Problem:</strong>Pasting text into websites creates a <em>wall of text</em> that is broken for screen readers, search engines, and maintainability.</P>
+        <p> <strong>Solution:</strong> Use this reference to learn the correct semantic HTML tags to structureypour content</p>
+    </header>
+    <main>
+        <table border="1" width="100%">
+            <thead>
+                <tr>
+                    <th width="50%">Input: Unstructured Text (The problem)</th>
+                    <th width="50%">Output: Semantic HTML (The Solution)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <textarea rows="10" style="width: 100%;" placeholder=" Paste your Bad, unstructured text here...."></textarea>
+                    </td>
+                    <td>
+                        <section style="padding: 10px;">
+                             <h2>My Grocery List</h2>
+                            <ul>
+                                <li>Apples</li>
+                                <li>Bread</li>
+                                <li>Milk</li>    
+                            </ul>
+                            <h3>Instructions</h3>
+                            <ol>
+                                <li>Go to store</li>
+                                <li>Buy items</li>
+                                <li>Return home</li>
+                        </section>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+    <article>
+        <h2>Semantic HTML Referenece Table</h2>
+        <table border="1" width="100%">
+             <thead>
+                <tr>
+                    <th>What You See (Visual Pattern)</th>
+                    <th>What It Means(Semantic Meaing)</th>
+                    <th>The Correct HTML Tag</th>
+                    <th>Code Example</th>
+                </tr>
+             </thead>
+             <tbody>
+                <tr>
+                    <td>A large bold title at the top</td>
+                    <td>The main heading of the page</td>
+                    <td><code>&lt;h1&gt;</code></td>
+                    <td><code>&lt;h1&gt;Document Title&lt;/h1&gt;</code></td>
+                </tr>
+                <tr>
+                    <td>A smaller, bold sub-title</td>
+                    <td>A section heading</td>
+                    <td><code>&lt;h2&gt;</code> to <code>&lt;h6&gt;</code></td>
+                    <td><code>&lt;h2&gt;Chapter 1&lt;/h2&gt;</code></td>
+                </tr>
+                <tr>
+                    <td>Items listed with dashes (*, -)</td>
+                    <td>An unordered sequence of items</td>
+                    <td><code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code></td>
+                    <td><code>&lt;ol&gt;&lt;li&gt; Item&lt;/li&gt;&lt;/ul&gt;</code></td>
+                </tr>
+                <tr>
+                    <td>Item listed with numbers (1., 2.)</td>
+                    <td>An ordered sequence of steps</td>
+                    <td><code>&lt;ul&gt;</code> and <code>&lt;li&gt;</code></td>
+                    <td><code>&lt;ol&gt;&lt;li&gt;Step One&lt;/li&gt;&lt;/ol&gt;</code></td>
+                    <tr>
+                        <td>A term followed by its definition</td>
+                        <td>A description list</td>
+                        <td><code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, <code>&lt;dd&gt;</code></td>
+                        <td><code>&lt;dl&gt;&lt;dt&gt;HTML&lt;/dt&gt;&lt;dd&gt;HyperText Markup Language&lt;/dd&gt;&lt;/dl&gt;</code></td>
+                </tr>    
+                <tr>
+                     <td>A clickable link (e.g., "Click here")</td>
+                     <td>A hyperlink to another resource</td>
+                     <td><code>&lt;a href= "..."&gt;</code></td>
+                     <td><code>&lt;a href= "https://example.com"&gt;Visit Site&lt;/a&gt;</code></td>
+                </tr>
+             </tbody>
+        </table>
+    </article>
+    <section>
+        <h2>Submit Bad HTML You've Found</h2>
+        <p>Found a website using <code>&lt;div&gt;</code> for everything or <code>&lt;br&gt;</code> for lists? Submit it below to help build a gallery of common mistakes</p>
+
+        <form>
+             <p>
+                <label for="url">Website URL</label><br>
+                <input type="url" id="url" name="url" placeholder="https://example.com/page" style="width:100%;">
+             </p>
+             <p>
+                <label for="bad-html">Paste the Bad HTML Snippet:</label><br>
+                <textarea name="bad-html" id="bad-html" rows="5" placeholder="&lt;div&gt;My List&lt;/div&gt;&#10;&lt;div&gt;- Item 1&lt;/div&gt;- Item 2&lt;/div&gt;" style="width: 100%;"></textarea>
+             </p>
+             <p> 
+                <label for="email">Your Email (optional)</label><br>
+                <input type="email" id="email" name="email" placeholder="name@example.com" style="width: 100%;">
+             </p>
+             <button type="submit">Submit Bad HTML Example</button>
+             <p><small><em>Note: This is a demonstration form. To make it work, you would need to learn backend (e.g., Node.js python) later.</em></small></p>
+         </form>
+    </section>
+    <footer>
+        <hr>
+        <p>Project by Lucky Dike Egbuonu. Built with 100% semantic HTML as a foundation for learning web development.</p>
+        <p>Next steps: Style this with CSS, then make the converter interactive with javaScript.</p>
+    </footer>
+</body>
+</html>
